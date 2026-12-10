@@ -1,0 +1,49 @@
+{
+  "campus": "Alliance University — Central Campus (Anekal, Bengaluru)",
+  "nodes": [
+    { "id": "N1", "name": "Main Gate", "type": "entrance", "x": 1.0, "y": 1.2, "note": "Primary entrance along Chandapura-Anekal Main Road." },
+    { "id": "N2", "name": "Admin Block", "type": "academic", "x": 2.4, "y": 2.2, "note": "Administrative offices, student services, and campus leadership." },
+    { "id": "N3", "name": "Central Library", "type": "facility", "x": 3.8, "y": 3.2, "note": "Central library, reading spaces, and academic reference resources." },
+    { "id": "N4", "name": "Learning Center-1", "type": "academic", "x": 4.2, "y": 1.8, "note": "Academic classrooms, lecture halls, and seminar spaces." },
+    { "id": "N5", "name": "Learning Center-2", "type": "academic", "x": 5.5, "y": 2.6, "note": "Teaching block, classrooms, and department facilities." },
+    { "id": "N6", "name": "Learning Center-3", "type": "academic", "x": 6.6, "y": 3.5, "note": "Academic block with classrooms, labs, and study areas." },
+    { "id": "N7", "name": "Food Court", "type": "dining", "x": 3.3, "y": 4.7, "note": "Main campus dining area and food stalls." },
+    { "id": "N8", "name": "Al-Fresco", "type": "dining", "x": 5.3, "y": 4.6, "note": "Outdoor seating and casual student gathering space." },
+    { "id": "N9", "name": "Activity Center", "type": "facility", "x": 6.7, "y": 5.4, "note": "Student activities, indoor/recreation spaces, and campus events." },
+    { "id": "N10", "name": "Basketball Court", "type": "sports", "x": 7.6, "y": 6.8, "note": "Outdoor basketball court in the sports zone." },
+    { "id": "N11", "name": "Football Ground", "type": "sports", "x": 6.0, "y": 7.7, "note": "Campus football pitch and outdoor field area." },
+    { "id": "N12", "name": "Cricket Ground", "type": "sports", "x": 4.1, "y": 7.9, "note": "Main campus cricket ground." },
+    { "id": "N13", "name": "HOR-1", "type": "residential", "x": 1.8, "y": 5.9, "note": "Hall of Residence 1 student accommodation." },
+    { "id": "N14", "name": "HOR-2", "type": "residential", "x": 2.9, "y": 7.0, "note": "Hall of Residence 2 student accommodation." }
+  ],
+  "edges": [
+    { "from": "N1", "to": "N2", "distance": 110, "accessible": true, "path_type": "Main campus avenue" },
+    { "from": "N1", "to": "N7", "distance": 140, "accessible": true, "path_type": "Paved walkway" },
+    { "from": "N1", "to": "N13", "distance": 190, "accessible": true, "path_type": "Perimeter path" },
+
+    { "from": "N2", "to": "N3", "distance": 95, "accessible": true, "path_type": "Level walkway" },
+    { "from": "N2", "to": "N4", "distance": 85, "accessible": false, "path_type": "Stairway / steps" },
+    { "from": "N2", "to": "N7", "distance": 120, "accessible": true, "path_type": "Internal pathway" },
+
+    { "from": "N3", "to": "N4", "distance": 70, "accessible": true, "path_type": "Ramp / accessible path" },
+    { "from": "N3", "to": "N5", "distance": 100, "accessible": true, "path_type": "Academic walkway" },
+    { "from": "N3", "to": "N9", "distance": 130, "accessible": false, "path_type": "Stepped shortcut" },
+
+    { "from": "N4", "to": "N5", "distance": 60, "accessible": true, "path_type": "Connecting walkway" },
+    { "from": "N5", "to": "N6", "distance": 65, "accessible": true, "path_type": "Connecting walkway" },
+    { "from": "N6", "to": "N8", "distance": 80, "accessible": true, "path_type": "Courtyard path" },
+    { "from": "N6", "to": "N9", "distance": 90, "accessible": false, "path_type": "Steps / elevation change" },
+
+    { "from": "N7", "to": "N8", "distance": 55, "accessible": true, "path_type": "Dining plaza path" },
+    { "from": "N7", "to": "N13", "distance": 115, "accessible": true, "path_type": "Residential connector" },
+    { "from": "N8", "to": "N9", "distance": 75, "accessible": true, "path_type": "Level walkway" },
+
+    { "from": "N9", "to": "N10", "distance": 85, "accessible": true, "path_type": "Sports zone path" },
+    { "from": "N10", "to": "N11", "distance": 105, "accessible": true, "path_type": "Field boundary path" },
+    { "from": "N11", "to": "N12", "distance": 125, "accessible": true, "path_type": "Sports ground path" },
+    { "from": "N12", "to": "N14", "distance": 150, "accessible": true, "path_type": "Outer campus path" },
+
+    { "from": "N13", "to": "N14", "distance": 50, "accessible": true, "path_type": "Hostel courtyard path" },
+    { "from": "N14", "to": "N10", "distance": 130, "accessible": false, "path_type": "Unpaved / stepped slope" }
+  ]
+}
