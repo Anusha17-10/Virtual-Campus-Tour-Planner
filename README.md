@@ -1,4 +1,5 @@
 # Alliance University — Virtual Campus Tour Planner
+> **Live Demo:** [Open Virtual Campus Tour Planner](https://virtual-campus-tour-planner-qk4vfnbftjdcgcyfwvbn2w.streamlit.app/)
 
 An interactive web application built with **Python**, **Streamlit**, **Matplotlib**, and **Plotly** that computes shortest and step-free walking routes across **Alliance University’s Central Campus (Anekal, Bengaluru)** using **Dijkstra's Algorithm**.
 
